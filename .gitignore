@@ -1,0 +1,44 @@
+﻿# File di backup e temporanei
+index-old.html
+index-new.html
+*.bak
+*.tmp
+*~
+
+# File di configurazione locale
+argv.json
+ide_state.json
+*.bat
+*.ps1
+!setup-auto-sync-github.ps1
+
+# Documentazione interna (opzionale - puoi includerli se vuoi)
+# COME_AGGIORNARE_SITO.md
+# COME_PUBBLICARE_SITO.md
+# CONFIGURA_AUTO_SYNC.md
+# QUICK_START_AUTO_SYNC.md
+# GUIDA_PUBBLICAZIONE.html
+# guida-auto-sync-github.html
+
+# Estensioni e file di sistema
+extensions/
+.vscode/
+.idea/
+
+# File Pine Script (non necessari per il sito)
+*.pine
+
+# File di log
+*.log
+
+# File di sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# File di sincronizzazione
+file-watcher.ps1
+auto-commit.ps1
+
+# File markdown di contenuti (opzionale)
+# enoteca_contenuti_web.md
